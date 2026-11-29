@@ -1,0 +1,293 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f7f7f2;
+  color: #222222;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+
+h1, h2, h3 {
+  color: #024720;                   
+}
+h2 {
+  border-bottom: 3px solid #18cc3f; 
+  padding-bottom: 5px;
+}
+a {
+  color: #024720;
+}
+a:hover {
+  color: #18cc3f;                   
+}
+
+
+header {
+  background-color: #024720;
+  color: white;
+  padding: 15px 20px;
+  border-bottom: 5px solid #18cc3f; 
+}
+.logo {
+  display: flex;              
+  align-items: center;
+}
+.logo img {
+  width: 100px;
+  margin-right: 12px;
+}
+.logo span {
+  font-family: "Raleway", serif;
+  font-style: italic;
+  font-size: 70px;
+  font-weight: bold;
+}
+.logo .fit {
+  color: #18cc3f;                  
+}
+
+
+nav{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul {
+  list-style: none;                 
+  margin: 10px 0 0 0;
+  padding: 0;
+  display: flex;                    
+  flex-wrap: wrap;
+}
+nav li {
+  margin-right: 40px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #45c661;
+  text-decoration: underline;
+}
+nav a.current {
+  border-bottom: 3px solid #18cc3f; 
+}
+
+
+main {
+  max-width: 900px;                 
+  margin: 0 auto;                   
+  padding: 20px;
+}
+section {
+  margin-bottom: 30px;
+}
+img {
+  transition: box-shadow 0.4s ease;
+  max-width: 100%;                  
+  height: auto;
+  border-radius: 10px;              
+}
+
+
+.intro {
+  background-color: #e6f2ea;        
+  padding: 20px;
+  border-radius: 10px;
+}
+figure {
+  margin: 20px 0;
+}
+figcaption {
+  font-size: 14px;
+  color: #555555;
+  margin-top: 5px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;        
+  background-color: white;
+}
+th, td {
+  border: 1px solid #999999;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color: #024720;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f0f6f2;        
+}
+td img {
+  width: 80px;                      
+}
+
+
+.picture-list {
+  list-style: none;
+  padding: 0;
+}
+.picture-list li {
+  display: flex;                    
+  align-items: center;
+  border-bottom: 1px solid #cccccc;
+  padding: 10px 0;
+}
+.picture-list img {
+  width: 80px;
+  margin-right: 15px;
+}
+
+
+.phase-title {
+  display: flex;
+  align-items: center;
+}
+.phase-title img {
+  width: 70px;
+  margin-right: 15px;
+}
+
+
+.note {
+  background-color: #fff3e3;
+  border-left: 6px solid #18cc3f;
+  padding: 10px 15px;
+}
+
+
+.button {
+  display: inline-block;
+  background-color: #18cc3f;
+  color: #222222;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;   
+}
+.button:hover {
+  background-color: #024720;
+  color: white;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #999999;
+  border-radius: 4px;
+  font-size: 16px;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #18cc3f;
+}
+input[type="checkbox"] {
+  width: auto;                      
+}
+button {
+  margin-top: 15px;
+  background-color: #18cc3f;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #024720;
+  color: white;
+}
+
+
+details {
+  background-color: white;
+  border: 1px solid #999999;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+footer {
+  background-color: #024720;
+  color: white;
+  
+  padding: 15px;
+  font-size: 14px;
+  border-top: 5px solid #18cc3f;
+
+  display: flex;
+  align-items: center;             
+  justify-content: space-between;  
+}
+
+img:hover
+{
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  
+  
+  animation: slowFloat 4s ease-in-out infinite;
+}
+
+.YT
+{
+  background-color: #bce9cb;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+}
+
+.ytVid
+{
+  margin: 10px;
+}
+
+#Result
+{
+  align-items: center;
+  background-color: #d9f8e3;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+}
+
+#Errors
+{
+  background-color: #e8a6a6;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+}
+
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;         
+  }
+  nav li {
+    margin-bottom: 8px;
+  }
+  main {
+    padding: 12px;
+  }
+  td img, .picture-list img {
+    width: 55px;                    
+  }
+}
