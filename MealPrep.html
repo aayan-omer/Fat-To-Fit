@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal prep | Fat to Fit</title>
+  <link rel="icon" href="images/logo.png" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Fat to Fit logo: a person celebrating on top of three rising steps"></a><span>Fat to <span class="fit">Fit</span></span></div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore</a></li>
+      <li><a class="current" href="MealPrep.html">Meal prep</a></li>
+      <li><a href="GetFit.html">Get Fit</a></li>
+      <li><a href="CalCalculator.html">Calorie Calculator</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1>Confused about what you should eat?</h1>
+  <p>No need to worry, our carefully assorted meal plans are here to guide you</p>
+  <p>A perfect balance of necessary nutrients and flavour</p>
+
+  <h2>Deciding your meal plan</h2>
+
+  <form id="MealForm" onsubmit="event.preventDefault(); Meals()">
+  <label for="Want">What are you trying to do?</label>
+  <select id="Want" name="Want" required>
+    <option value="">Choose one</option>
+    <option value="Gain">Gain weight</option>
+    <option value="Lose">Lose Weight</option>
+    <option value="Maintain">Maintain Weight</option>
+  </select>
+  <button type="submit">Suggest Meals</button>  
+  </form>
+  
+  <div id="SuggestedMeals">
+
+  <br><br>
+</main>
+<div id="footer-placeholder"></div>
+</body>
+<script src="main.js"></script>
+</html>

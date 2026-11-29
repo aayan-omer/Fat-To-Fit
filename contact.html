@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Fat to Fit</title>
+  <link rel="icon" href="images/logo.png" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Fat to Fit logo: a person celebrating on top of three rising steps"></a><span>Fat to <span class="fit">Fit</span></span></div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore</a></li>
+      <li><a href="MealPrep.html">Meal prep</a></li>
+      <li><a href="GetFit.html">Get Fit</a></li>
+      <li><a href="CalCalculator.html">Calorie Calculator</a></li>
+      <li><a class = "current" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+    <h1>Contact and feedback</h1>
+    <p>Tell us what helped and what did not. Please do not share medical details.</p>
+    <figure>
+    <img src="images/bubble.svg" alt="A speech bubble with lines of text" width="140">
+    </figure>
+    <form action="mailto:ftftheguide@gmail.com" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required minlength="2">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic" required>
+        <option value="">Choose one</option>
+        <option>Exercises</option>
+        <option>Meals</option>
+        <option>Website problem</option>
+      </select>
+
+      <label for="message">Message (at least 15 characters)</label>
+      <textarea id="message" name="message" rows="5" required minlength="15"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+</main>
+<div id="footer-placeholder"></div>
+</body>
+<script src="main.js"></script>
+</html>
